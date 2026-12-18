@@ -1,0 +1,17 @@
+model,config,fits,diverged_test,diverged_val
+MLP-OSA,miso,1440,0,0
+MLP-OSA,miso_uk,1440,0,0
+MLP-OSA,siso,1440,0,0
+MLP-OSA,siso_uk,1440,0,0
+MLP-SIM,miso,1440,0,0
+MLP-SIM,miso_uk,1440,0,0
+MLP-SIM,siso,1440,0,0
+MLP-SIM,siso_uk,1440,0,0
+POLY-OSA,miso,144,102,101
+POLY-OSA,miso_uk,144,62,51
+POLY-OSA,siso,144,106,96
+POLY-OSA,siso_uk,144,59,45
+POLY-SIM,miso,144,109,104
+POLY-SIM,miso_uk,144,68,64
+POLY-SIM,siso,144,107,92
+POLY-SIM,siso_uk,144,69,60

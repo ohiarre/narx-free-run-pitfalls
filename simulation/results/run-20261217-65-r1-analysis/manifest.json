@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "run-20261203-30-j1-regressors": "with overlays run-20261206-35-j1-divfix, run-20261206-39-j1-f1c718",
+    "r1_run": "run-20261217-64-r1-chrono-tuning",
+    "r1_rows": 51840
+  },
+  "regression_check": "run-20261206-43-j-analysis",
+  "git_commit": "8553e683142b7d037aa1c00b84ce15233600fa5c-dirty",
+  "design": "reports/2026-12-17-revision-plan.md"
+}

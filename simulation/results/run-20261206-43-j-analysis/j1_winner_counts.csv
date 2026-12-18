@@ -1,0 +1,5 @@
+config,DecisionTree,ExtraTrees,GradientBoosting,KNN,LinReg,MLP,PolyReg,RandomForest,SVM
+miso,16,7,8,18,21,28,8,6,8
+miso_uk,18,8,4,4,26,26,13,17,4
+siso,21,10,16,11,0,18,13,13,18
+siso_uk,24,3,7,2,11,47,0,18,8

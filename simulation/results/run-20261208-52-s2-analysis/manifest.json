@@ -1,0 +1,8 @@
+{
+  "run_id": "run-20261208-52-s2-analysis",
+  "s1": null,
+  "s2": "run-20261208-51-s2-synth",
+  "n_boot": 2000,
+  "git_commit": "1365fdfbca78f90f23599de33b7149a282711038-dirty",
+  "finished": "2026-12-08T23:35:59"
+}

@@ -1,0 +1,25 @@
+== 1. Synthetic selection benchmark (K24 = 4 regressors x 6 lags)
+max |mean diff| vs s1_summary: delta 9.2e-17, b 8.5e-17, dG 9.7e-17, dN 9.9e-17
+stationary: mean delta 0.006..0.093 | b CI above 0: 8/8 | dG CI contains 0: 6/8 | test worse on new data 34..45 %
+drift: mean delta 0.068..0.112 | mean delta_N -0.023..-0.014
+main text: 0.006..0.093 | 8/8 | 6/8 | 34..45 % ; drift 0.068..0.112 | -0.023..-0.014
+
+== 2. Criterion benchmark, Table tab:synth2 (median gain G_oer - G_arx, share > 0)
+max |D - (G_oer - G_arx)| = 2.8e-14
+                        median  share_pos
+scenario config  order                   
+L-EE     siso    2       0.007       0.71
+                 5      -0.008       0.35
+         siso_uk 2      -0.003       0.24
+                 5      -0.024       0.05
+L-OE     siso    2       0.045       1.00
+                 5       0.001       0.66
+         siso_uk 2       0.042       1.00
+                 5       0.000       0.58
+
+== 3. Table tab:data: persistence R2 (= Eq. ceiling) and D1 share
+F1C   days 718  persistence R2 0.78723  Eq.ceiling 0.78723  rho1 0.8934  D1 4.0 %
+F11   days 953  persistence R2 0.87967  Eq.ceiling 0.87967  rho1 0.9415  D1 84.8 %
+F14   days 568  persistence R2 0.35946  Eq.ceiling 0.35946  rho1 0.6593  D1 97.5 %
+F15D  days 953  persistence R2 0.85906  Eq.ceiling 0.85906  rho1 0.9293  D1 0.0 %
+Table 2: 0.787 / 0.880 / 0.359 / 0.859; D1 4.0 / 84.8 / 97.5 / 0.0 %; text rho1 (F-1 C) 0.893

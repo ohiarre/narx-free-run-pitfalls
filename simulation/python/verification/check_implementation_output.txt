@@ -1,0 +1,38 @@
+[PASS] lag matrix hand example (n=2, SISO, u_k)
+[PASS] lag matrix == loop reference (MISO, n=2, u_k=False)  (shape (298, 12))
+[PASS] lag matrix == loop reference (MISO, n=2, u_k=True)  (shape (298, 17))
+[PASS] lag matrix == loop reference (MISO, n=7, u_k=False)  (shape (293, 42))
+[PASS] lag matrix == loop reference (MISO, n=7, u_k=True)  (shape (293, 47))
+[PASS] lag matrix == loop reference (MISO, n=20, u_k=False)  (shape (280, 120))
+[PASS] lag matrix == loop reference (MISO, n=20, u_k=True)  (shape (280, 125))
+[PASS] LS recovers true ARX parameters (u_k=False)  (max |error| = 8.9e-16)
+[PASS] sklearn LS == numpy QR solution (u_k=False)  (max |diff| = 1.2e-15)
+[PASS] free-run of the true model reproduces data (u_k=False)  (max |error| = 4.9e-15)
+[PASS] OSA of the true model reproduces data (u_k=False)  (max |error| = 3.8e-15)
+[PASS] LS recovers true ARX parameters (u_k=True)  (max |error| = 8.0e-15)
+[PASS] sklearn LS == numpy QR solution (u_k=True)  (max |diff| = 2.4e-15)
+[PASS] free-run of the true model reproduces data (u_k=True)  (max |error| = 1.4e-14)
+[PASS] OSA of the true model reproduces data (u_k=True)  (max |error| = 1.4e-14)
+[PASS] free-run independent of measured y after the first n samples
+[PASS] R2 hand example
+[PASS] well 15/9-F-1 C has 746 daily rows  (746 rows)
+[PASS] sampling time is exactly 1 day, no gaps  (unique steps [1] d)
+[PASS] BORE_LIQ_VOL = BORE_OIL_VOL + BORE_WAT_VOL
+[PASS] SISO: record length after static-period cut = 718  (N=718)
+[PASS] SISO: n_train = int(0.7 N) = 502  (n_train=502)
+[PASS] SISO: no missing values
+[PASS] SISO: training block scaled to exactly [0, 1]  ([0.0, 1.0])
+       SISO: first date 2014-05-05, last 2016-04-21, split date 2015-09-19; y range train 0.0-1879.6 Sm3/d; test-block scaled y range [0.000, 0.931]
+[PASS] MISO: record length after static-period cut = 718  (N=718)
+[PASS] MISO: n_train = int(0.7 N) = 502  (n_train=502)
+[PASS] MISO: no missing values
+[PASS] MISO: training block scaled to exactly [0, 1]  ([0.0, 1.0])
+       MISO: first date 2014-05-05, last 2016-04-21, split date 2015-09-19; y range train 0.0-1879.6 Sm3/d; test-block scaled y range [0.000, 0.931]
+[PASS] delayed free-run == direct transcription (u_k=False)  (max |diff| = 0.0e+00)
+[PASS] delayed free-run == direct transcription (u_k=True)  (max |diff| = 0.0e+00)
+[PASS] authors' CSV parsing of BORE_OIL_VOL emulated from xlsx  (max |diff| = 0.0e+00)
+[PASS] authors' CSV parsing of BORE_WAT_VOL emulated from xlsx  (max |diff| = 0.0e+00)
+[PASS] authors-equivalent ARX reproduces notebook R2 (SISO, lag 2)  (ours (0.773766, 0.776327, 0.371276, 0.39605), max |diff| = 4.9e-07)
+[PASS] authors-equivalent ARX reproduces notebook R2 (MISO, lag 4)  (ours (0.803837, 0.795057, 0.584552, 0.592396), max |diff| = 1.2e-06)
+
+0 check(s) failed

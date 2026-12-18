@@ -1,0 +1,37 @@
+[PASS] correct  siso     run-20261217-60-ablation-correct vs run-20261022-01-arx-narx-paper: max |diff| 0.0e+00
+[PASS] correct  siso_uk  run-20261217-60-ablation-correct vs run-20261022-01-arx-narx-paper: max |diff| 0.0e+00
+[PASS] correct  miso     run-20261217-60-ablation-correct vs run-20261022-01-arx-narx-paper: max |diff| 0.0e+00
+[PASS] correct  miso_uk  run-20261217-60-ablation-correct vs run-20261022-01-arx-narx-paper: max |diff| 0.0e+00
+[PASS] D1 only  siso     run-20261217-61-ablation-d1 vs run-20261022-03-arx-narx-ablation-target: max |diff| 0.0e+00
+[PASS] D1 only  siso_uk  run-20261217-61-ablation-d1 vs run-20261022-03-arx-narx-ablation-target: max |diff| 0.0e+00
+[PASS] D1 only  miso     run-20261217-61-ablation-d1 vs run-20261022-03-arx-narx-ablation-target: max |diff| 0.0e+00
+[PASS] D1 only  miso_uk  run-20261217-61-ablation-d1 vs run-20261022-03-arx-narx-ablation-target: max |diff| 0.0e+00
+[PASS] D2 only  siso     run-20261217-62-ablation-d2 vs run-20261022-04-arx-narx-ablation-fs: max |diff| 0.0e+00
+[PASS] D2 only  siso_uk  run-20261217-62-ablation-d2 vs run-20261022-04-arx-narx-ablation-fs: max |diff| 0.0e+00
+[PASS] D2 only  miso     run-20261217-62-ablation-d2 vs run-20261022-04-arx-narx-ablation-fs: max |diff| 0.0e+00
+[PASS] D2 only  miso_uk  run-20261217-62-ablation-d2 vs run-20261022-04-arx-narx-ablation-fs: max |diff| 0.0e+00
+[PASS] D1+D2    siso     run-20261217-63-ablation-d1d2 vs run-20261022-02-arx-narx-authorsequiv: max |diff| 0.0e+00
+[PASS] D1+D2    siso_uk  run-20261217-63-ablation-d1d2 vs run-20261022-02-arx-narx-authorsequiv: max |diff| 0.0e+00
+[PASS] D1+D2    miso     run-20261217-63-ablation-d1d2 vs run-20261022-02-arx-narx-authorsequiv: max |diff| 0.0e+00
+[PASS] D1+D2    miso_uk  run-20261217-63-ablation-d1d2 vs run-20261022-02-arx-narx-authorsequiv: max |diff| 0.0e+00
+[PASS] D1+D2 reproduces the authors' notebook ('siso', 'LinReg'): lag 2 vs 2.0, max |diff| 4.1e-07
+[PASS] D1+D2 reproduces the authors' notebook ('siso', 'PolyReg'): lag 2 vs 2.0, max |diff| 4.1e-07
+[PASS] D1+D2 reproduces the authors' notebook ('siso_uk', 'LinReg'): lag 20 vs 20.0, max |diff| 4.0e-07
+[PASS] D1+D2 reproduces the authors' notebook ('siso_uk', 'PolyReg'): lag 2 vs 2.0, max |diff| 2.6e-07
+[PASS] D1+D2 reproduces the authors' notebook ('miso', 'LinReg'): lag 4 vs 4.0, max |diff| 1.2e-06
+[PASS] D1+D2 reproduces the authors' notebook ('miso', 'PolyReg'): lag 5 vs 5.0, max |diff| 2.5e-06
+[PASS] D1+D2 reproduces the authors' notebook ('miso_uk', 'LinReg'): lag 11 vs 11.0, max |diff| 1.4e-06
+[PASS] D1+D2 reproduces the authors' notebook ('miso_uk', 'PolyReg'): lag 10 vs 10.0, max |diff| 4.5e-07
+                    lag                         r2_fs_total                              
+behaviours      correct D1 only D2 only   D1+D2     correct D1 only        D2 only  D1+D2
+config  model                                                                            
+siso    LinReg  17.0000  2.0000  9.0000  2.0000      0.6837  0.6061 -49599073.3607 0.3961
+        PolyReg  4.0000  2.0000  4.0000  2.0000      0.2415  0.6061         0.0770 0.3961
+siso_uk LinReg  19.0000 20.0000 18.0000 20.0000      0.9176  0.8203         0.6902 0.6867
+        PolyReg 20.0000 20.0000  4.0000  2.0000      0.8521  0.8158         0.6101 0.6581
+miso    LinReg   4.0000 11.0000  7.0000  4.0000      0.7018  0.6992         0.5072 0.5924
+        PolyReg  7.0000  5.0000  4.0000  5.0000      0.7389  0.7591         0.5834 0.6627
+miso_uk LinReg  11.0000  3.0000 12.0000 11.0000      0.8775  0.7896         0.7509 0.7152
+        PolyReg 20.0000 10.0000 10.0000 10.0000      0.9499  0.8609         0.7752 0.7553
+
+ALL CHECKS PASS; table written to simulation/results/tables/r3_ablation_2x2.csv

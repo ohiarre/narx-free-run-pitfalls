@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "run-20261203-30-j1-regressors": 25920,
+    "run-20261203-31-j2-oe": 6313,
+    "run-20261203-32-j3-simnet": 12672
+  },
+  "git_commit": "13924c4064666f2cecbbada79c2f8d01a3d55c6e-dirty",
+  "overlays": {
+    "run-20261203-30-j1-regressors": [
+      "run-20261206-35-j1-divfix",
+      "run-20261206-39-j1-f1c718"
+    ],
+    "run-20261203-31-j2-oe": [
+      "run-20261206-40-j2-f1c718"
+    ],
+    "run-20261203-32-j3-simnet": [
+      "run-20261206-36-j3-divfix",
+      "run-20261206-41-j3-f1c718"
+    ]
+  },
+  "overlay_cells": {
+    "run-20261206-35-j1-divfix": 75,
+    "run-20261206-39-j1-f1c718": 1080,
+    "run-20261206-40-j2-f1c718": 12,
+    "run-20261206-36-j3-divfix": 3,
+    "run-20261206-41-j3-f1c718": 132
+  },
+  "cells": {
+    "run-20261203-30-j1-regressors": 4320,
+    "run-20261203-31-j2-oe": 48,
+    "run-20261203-32-j3-simnet": 528
+  }
+}

@@ -1,0 +1,51 @@
+config,comparison,result
+siso,C1 best of nine (S-val) lower RMSE than LinReg (S-val),"9/12, median diff +13.2"
+siso,"C2 optimism RMSE(S-val) - RMSE(S-test) (median, max)","41.8, 1683.8"
+siso,C2 best of nine S-val lower RMSE than S-train,"9/12, median diff +22.8"
+siso,C3 OE-r lower RMSE than ARX-LS,"7/12, median diff +19.5"
+siso,C7 OE-r lower RMSE than OE-s-rej,"4/12, median diff -0.1"
+siso,C4 MLP-SIM lower RMSE than MLP-OSA,"9/12, median diff +141.2"
+siso,C4 POLY-SIM lower RMSE than POLY-OSA,"6/8, median diff +134.8"
+siso,C5 sim-error model lower RMSE than best of nine,"4/11, median diff -31.8"
+siso,C8 LinReg: correct free run lower RMSE than D2,"8/12, median diff +1.2"
+siso,C8 PolyReg: correct free run lower RMSE than D2,"7/10, median diff +1.1"
+siso_uk,C1 best of nine (S-val) lower RMSE than LinReg (S-val),"6/12, median diff -5.5"
+siso_uk,"C2 optimism RMSE(S-val) - RMSE(S-test) (median, max)","42.6, 2829.9"
+siso_uk,C2 best of nine S-val lower RMSE than S-train,"10/12, median diff +32.3"
+siso_uk,C3 OE-r lower RMSE than ARX-LS,"4/12, median diff -11.5"
+siso_uk,C7 OE-r lower RMSE than OE-s-rej,"4/12, median diff -0.0"
+siso_uk,C4 MLP-SIM lower RMSE than MLP-OSA,"4/12, median diff -27.4"
+siso_uk,C4 POLY-SIM lower RMSE than POLY-OSA,"1/8, median diff -63.4"
+siso_uk,C5 sim-error model lower RMSE than best of nine,"3/11, median diff -22.2"
+siso_uk,C8 LinReg: correct free run lower RMSE than D2,"10/12, median diff +92.4"
+siso_uk,C8 PolyReg: correct free run lower RMSE than D2,"4/5, median diff +113.4"
+miso,C1 best of nine (S-val) lower RMSE than LinReg (S-val),"9/12, median diff +15.2"
+miso,"C2 optimism RMSE(S-val) - RMSE(S-test) (median, max)","51.3, 2316.9"
+miso,C2 best of nine S-val lower RMSE than S-train,"9/12, median diff +14.0"
+miso,C3 OE-r lower RMSE than ARX-LS,"9/12, median diff +72.8"
+miso,C7 OE-r lower RMSE than OE-s-rej,"5/12, median diff -0.0"
+miso,C4 MLP-SIM lower RMSE than MLP-OSA,"9/12, median diff +131.1"
+miso,C4 POLY-SIM lower RMSE than POLY-OSA,"6/7, median diff +19.5"
+miso,C5 sim-error model lower RMSE than best of nine,"4/12, median diff -28.8"
+miso,C8 LinReg: correct free run lower RMSE than D2,"8/12, median diff +16.7"
+miso,C8 PolyReg: correct free run lower RMSE than D2,"6/9, median diff +18.4"
+miso_uk,C1 best of nine (S-val) lower RMSE than LinReg (S-val),"7/12, median diff +46.6"
+miso_uk,"C2 optimism RMSE(S-val) - RMSE(S-test) (median, max)","40.1, 2676.4"
+miso_uk,C2 best of nine S-val lower RMSE than S-train,"9/12, median diff +32.0"
+miso_uk,C3 OE-r lower RMSE than ARX-LS,"1/12, median diff -85.1"
+miso_uk,C7 OE-r lower RMSE than OE-s-rej,"7/12, median diff +0.0"
+miso_uk,C4 MLP-SIM lower RMSE than MLP-OSA,"1/12, median diff -74.2"
+miso_uk,C4 POLY-SIM lower RMSE than POLY-OSA,"1/9, median diff -66.9"
+miso_uk,C5 sim-error model lower RMSE than best of nine,"3/11, median diff -25.1"
+miso_uk,C8 LinReg: correct free run lower RMSE than D2,"9/12, median diff +21.1"
+miso_uk,C8 PolyReg: correct free run lower RMSE than D2,"8/9, median diff +74.1"
+all,C1 best of nine (S-val) lower RMSE than LinReg (S-val),31/48
+all,C2 best of nine S-val lower RMSE than S-train,37/48
+all,C3 OE-r lower RMSE than ARX-LS,21/48
+all,C7 OE-r lower RMSE than OE-s-rej,20/48
+all,C4 MLP-SIM lower RMSE than MLP-OSA,23/48
+all,C4 POLY-SIM lower RMSE than POLY-OSA,14/32
+all,C5 sim-error model lower RMSE than best of nine,14/45
+all,C8 LinReg: correct free run lower RMSE than D2,35/48
+all,C8 PolyReg: correct free run lower RMSE than D2,25/33
+all,"C2 optimism RMSE(S-val) - RMSE(S-test) (median, max)","43.9, 2829.9"

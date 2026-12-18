@@ -1,0 +1,20 @@
+# Authors-version environment (approved 2026-10-23: "yes, install python 3.11 environment").
+# Purpose: re-run the authors-equivalent pipeline under the package versions of the
+# authors' environment.yml (github.com/prj-phcp/sklearn-sid, branch master, read 2026-10-23),
+# to separate library-version effects from method differences.
+# Interpreter: CPython 3.11.3 (same as environment.yml), project-local in simulation/python/.py311
+# (installed with `py install --target=... 3.11.3-64`, no system registration).
+# Venv: simulation/python/.venv-authors. Their environment was Linux/conda-forge; this one is
+# Windows/PyPI wheels, so BLAS builds still differ.
+numpy==1.24.2
+scipy==1.10.1
+pandas==2.0.0
+scikit-learn==1.2.2
+joblib==1.2.0
+threadpoolctl==3.1.0
+python-dateutil==2.8.2
+pytz==2023.3
+tzdata==2023.3
+six==1.16.0
+# Not in the authors' environment; needed only to read the xlsx (pandas.read_excel).
+openpyxl==3.1.5

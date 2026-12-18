@@ -1,0 +1,25 @@
+== V1: delayed free run (theory/derivations/delayed-free-run.md)
+[PASS] V1a D2 recursion = A_D(q) yhat = q^-1 B(q) u + c: max |diff| = 3.6e-15 (200 random ARX)
+[PASS] V1b same equilibrium (Result 1): correct 2.6666666667, D2 2.6666666667, theory 2.6666666667
+[PASS] V1c example (b): P stable, P_D unstable: max|root| P = 0.8000, P_D = 1.3805
+[PASS] V1d example (b) by simulation: D2 end value nan (diverged), correct free run end value -1.0e-19
+[PASS] V1e Result 4 exact expression: R2 0.947567117613 vs 0.947567117613
+== V2: reflection parametrisation (theory/derivations/stable-reflection-parametrisation.md)
+[PASS] V2a Theorem 1 + 2 in exact arithmetic (step-up then step-down returns |kappa|<1): 300 random
+[PASS] V2b step-down inverts step-up (|kappa| <= 0.9, n <= 20): max err 4.2e-10
+[PASS] V2c all poles < r = 0.995 (moderate kappa, np.roots): max |pole| 0.995000
+[INFO] V2d saturated eta (n 10-20, 300 draws): float coefficients failing the exact test: 300 with r = 1, 194 with r = 0.995 (the guard in lm_oe_stable rejects such points)
+[PASS] V2e df/deta vs central differences: max rel err 1.4e-09
+[PASS] V2f restart 0 = ARX when ARX is inside the set: max diff 0.0e+00
+[PASS] V2g OE-r fits: cost never increases, poles < r: cost 0.989->0.957 rho 0.800, cost 9.708->0.957 rho 0.800, cost 48.783->0.957 rho 0.800
+== V3: truncated simulation loss (theory/derivations/truncated-simulation-gradient.md)
+[PASS] V3a BPTT gradient vs central differences (MLP, Poly2; T = 1, 30; with/without u_k): max rel err 2.3e-10
+[PASS] V3b T = 1 loss = one-step mean squared error: 1.303169146000757 vs 1.303169146000757
+[PASS] V3c linear map, one full window = OE criterion / (N - n): 4.87215413966323 vs 4.87215413966323
+[PASS] V3d dual ridge = primal ridge (p > N): max diff 1.6e-13
+== V4: selection optimism (theory/derivations/selection-optimism.md)
+[PASS] V4a E[max T] >= max mu >= E[T' at oracle choice]: 0.8085 >= 0.7600 >= 0.7450
+[PASS] V4b validation rule: reported = fresh (unbiased): 0.7448 vs 0.7449 (tolerance 0.0014)
+== V5: block evaluation never reads measured outputs inside the scored block
+[PASS] V5a val/test predictions unchanged when in-block outputs are overwritten: fold 2, F-11
+[PASS] V5b record lengths: {'15/9-F-1 C': 717, '15/9-F-11': 953, '15/9-F-14': 568, '15/9-F-15 D': 953}

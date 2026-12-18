@@ -1,0 +1,19 @@
+1. diverged S-val seeds: 9 in [{'well': 'F11', 'fold': 1, 'config': 'siso'}]
+   dropped (as reported): C1 29/48, C2 34/48, median optimism 0.236
+   as loss (-inf): C1 29/48, C2 34/48, median optimism 0.236
+2. C8 LinReg correct > D2 per well: {'F11': '4/12', 'F14': '10/12', 'F15D': '9/12', 'F1C': '12/12'}
+2. C8 PolyReg correct > D2 per well: {'F11': '0/3', 'F14': '9/11', 'F15D': '5/8', 'F1C': '11/11'}
+3. C3 OE-r > ARX-LS: 20 higher, 28 lower, of 48
+4.                                                 0
+OE-s-rej fits                          265.000000
+OE-s-rej rho>=0.999                    140.000000
+OE-r fits (all restarts)              5760.000000
+OE-r rho>0.99                         3752.000000
+OE-r rho max                             0.995004
+OE-r fp rejections (total)               0.000000
+OE-r fits with any fp rejection          0.000000
+OE-r end not exactly stable              0.000000
+OE-r selected (lowest cost) rho>0.99   194.000000
+OE-r selected fits                     288.000000
+ARX unstable (rho>=1)                   23.000000
+ARX fits                               288.000000

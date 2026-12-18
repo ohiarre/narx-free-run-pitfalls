@@ -1,0 +1,28 @@
+Test 1: free run of a known ARX against its transfer function G(q) (lfilter), first 60 samples
+[PASS] correct (narx.predict_fs): max rel. error 1.12e-15  (as expected)
+[FAIL] delayed (narx.predict_fs_delayed): max rel. error 9.73e+05  (as expected)
+[FAIL] last-row transcription of the authors' loop: max rel. error 9.73e+05  (as expected)
+Test 2: the delayed routines against the delayed-loop transfer function G_D(q) (lfilter), first 60 samples
+[FAIL] correct (narx.predict_fs): max rel. error 1.00e+00  (as expected)
+[PASS] delayed (narx.predict_fs_delayed): max rel. error 1.50e-16  (as expected)
+[PASS] last-row transcription of the authors' loop: max rel. error 1.50e-16  (as expected)
+[PASS] delayed == last-row transcription: max |diff| 0.0e+00  (as expected)
+Test 3: poles, static gain and stability
+[PASS] P_D(z) = P(z) + z^n (z - 1): P_D coefficients [1.0, 0.0, -1.5, 0.56]  (as expected)
+[PASS] fitted model stable (all |poles| < 1): poles [0.7, 0.8]  (as expected)
+[PASS] delayed loop unstable (a pole with |z| > 1): roots [(-1.3805+0j), (0.4242+0j), (0.9562+0j)]  (as expected)
+[PASS] same static gain B(1)/A(1) = B(1)/A_D(1): 10.833333 vs 10.833333  (as expected)
+[PASS] correct free run bounded over 300 samples: max |y| 8.38  (as expected)
+[PASS] delayed free run grows without bound: max |y| 9.40e+11  (as expected)
+Test 4: R2 of the persistence predictor y_hat_k = y_{k-1} equals Eq. (ceiling)
+[PASS] Eq. (ceiling) == direct R2: -0.591135339536 vs -0.591135339536  (as expected)
+[PASS] delayed loop turns a perfect static sensor into persistence (k >= n+1): max |y_hat_k - y_(k-1)| 0.0e+00  (as expected)
+[PASS] correct loop reproduces the perfect static sensor: max |y_hat_k - y_k| 0.0e+00  (as expected)
+Test 5: MISO with the current input (b0 != 0), n = 3, two inputs, against sum_i B_i(q)/A(q) u_i (lfilter)
+[PASS] MISO model stable: poles [-0.3, 0.5, 0.9]  (as expected)
+[PASS] correct (narx.predict_fs) vs sum B_i/A: max rel. error 4.93e-16  (as expected)
+[FAIL] correct (narx.predict_fs) vs sum q^-1 B_i/A_D: max rel. error 1.06e+00  (as expected)
+[FAIL] delayed (narx.predict_fs_delayed) vs sum B_i/A: max rel. error 6.42e-01  (as expected)
+[PASS] delayed (narx.predict_fs_delayed) vs sum q^-1 B_i/A_D: max rel. error 8.16e-16  (as expected)
+
+ALL OUTCOMES AS EXPECTED

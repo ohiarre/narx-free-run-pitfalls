@@ -1,0 +1,101 @@
+arm,config,comparison,r2_wins,r2_n,r2_median_diff,rmse_wins,rmse_n,rmse_median_diff_sm3d,r2_max
+shuffled-osa,siso,C1 best of nine > LinReg,9.0,12,0.06724078591051691,9.0,12.0,13.238592399609146,
+shuffled-osa,siso,C1n best nonlinear > LinReg,9.0,12,0.06724078591051691,9.0,12.0,13.238592399609146,
+shuffled-osa,siso,C2b best of nine S-val > S-train,8.0,12,0.1386335603686721,9.0,12.0,22.754687992167916,
+shuffled-osa,siso,"C2 increase, test-block choice over validation choice",,12,0.26184589797079044,,,41.83862088998197,8.789081693436428
+shuffled-osa,siso_uk,C1 best of nine > LinReg,5.0,12,-0.01730683539334349,6.0,12.0,-5.545865837437169,
+shuffled-osa,siso_uk,C1n best nonlinear > LinReg,6.0,12,-0.007612786126963367,7.0,12.0,2.5805752510303464,
+shuffled-osa,siso_uk,C2b best of nine S-val > S-train,10.0,12,0.19933937944876384,10.0,12.0,32.25519311364211,
+shuffled-osa,siso_uk,"C2 increase, test-block choice over validation choice",,12,0.2541045432708475,,,42.558874404398196,17.965526451514588
+shuffled-osa,miso,C1 best of nine > LinReg,9.0,12,0.034630946275416144,9.0,12.0,15.153355915813961,
+shuffled-osa,miso,C1n best nonlinear > LinReg,10.0,12,0.03991602387044241,10.0,12.0,22.600012576741236,
+shuffled-osa,miso,C2b best of nine S-val > S-train,8.0,12,0.08159145389633254,9.0,12.0,13.976029372626108,
+shuffled-osa,miso,"C2 increase, test-block choice over validation choice",,12,0.2557245805200177,,,51.27218218066781,13.69064971009563
+shuffled-osa,miso_uk,C1 best of nine > LinReg,7.0,12,0.08605579566037042,7.0,12.0,46.554694022682725,
+shuffled-osa,miso_uk,C1n best nonlinear > LinReg,8.0,12,0.14637590006573648,8.0,12.0,77.93334153969094,
+shuffled-osa,miso_uk,C2b best of nine S-val > S-train,9.0,12,0.14231814549069932,9.0,12.0,32.044900311432315,
+shuffled-osa,miso_uk,"C2 increase, test-block choice over validation choice",,12,0.13917917461231627,,,40.11007903066161,15.581785355947934
+shuffled-osa,all,C1 best of nine > LinReg,30.0,48,0.031492688361287394,31.0,48.0,11.113314111818553,
+shuffled-osa,all,C1n best nonlinear > LinReg,33.0,48,0.03730524166073956,34.0,48.0,15.602696660991086,
+shuffled-osa,all,C2b best of nine S-val > S-train,35.0,48,0.12830555554971226,37.0,48.0,28.616403364382407,
+shuffled-osa,all,"C2 increase, test-block choice over validation choice",,48,0.22624601550026086,,,43.9301945366291,17.965526451514588
+chrono-osa,siso,C1 best of nine > LinReg,8.0,12,0.13928546799831065,8.0,12.0,17.578503293172673,
+chrono-osa,siso,C1n best nonlinear > LinReg,8.0,12,0.13928546799831065,8.0,12.0,17.578503293172673,
+chrono-osa,siso,C2b best of nine S-val > S-train,8.0,12,0.1550050161793539,8.0,12.0,32.1120190194991,
+chrono-osa,siso,"C2 increase, test-block choice over validation choice",,12,0.2972125871837393,,,35.51547455116564,14.454755649094789
+chrono-osa,siso_uk,C1 best of nine > LinReg,6.0,12,-0.011362747616464386,6.0,12.0,-2.7816986281245093,
+chrono-osa,siso_uk,C1n best nonlinear > LinReg,7.0,12,0.011797194412253853,7.0,12.0,9.985974408838324,
+chrono-osa,siso_uk,C2b best of nine S-val > S-train,10.0,12,0.2828273391350253,10.0,12.0,50.86169681771185,
+chrono-osa,siso_uk,"C2 increase, test-block choice over validation choice",,12,0.3015322685369628,,,44.07821070935029,18.09996179635622
+chrono-osa,miso,C1 best of nine > LinReg,8.0,12,0.09579723593820753,8.0,12.0,18.55744676686527,
+chrono-osa,miso,C1n best nonlinear > LinReg,9.0,12,0.15848988157109278,9.0,12.0,24.340088203235382,
+chrono-osa,miso,C2b best of nine S-val > S-train,9.0,12,0.12930330186722538,9.0,12.0,28.44644441411009,
+chrono-osa,miso,"C2 increase, test-block choice over validation choice",,12,0.1284996338188022,,,36.000833778340265,13.68868723281572
+chrono-osa,miso_uk,C1 best of nine > LinReg,7.0,12,0.032102877429810384,7.0,12.0,37.28499925097809,
+chrono-osa,miso_uk,C1n best nonlinear > LinReg,8.0,12,0.08091758131847165,8.0,12.0,56.90298761919111,
+chrono-osa,miso_uk,C2b best of nine S-val > S-train,7.0,11,0.049704815180759865,7.0,11.0,47.24767817948597,
+chrono-osa,miso_uk,"C2 increase, test-block choice over validation choice",,12,0.3361435603905642,,,45.84627752934112,13.537837842037732
+chrono-osa,all,C1 best of nine > LinReg,29.0,48,0.029342036464976448,29.0,48.0,16.287541526683725,
+chrono-osa,all,C1n best nonlinear > LinReg,32.0,48,0.04280739123385888,32.0,48.0,20.293772778122047,
+chrono-osa,all,C2b best of nine S-val > S-train,34.0,47,0.13261933958747252,34.0,47.0,35.605906199463675,
+chrono-osa,all,"C2 increase, test-block choice over validation choice",,48,0.29265196060047105,,,40.34476762961991,18.09996179635622
+chrono-fr,siso,C1 best of nine > LinReg,8.0,12,0.06550878068466663,8.0,12.0,20.24442165112805,
+chrono-fr,siso,C1n best nonlinear > LinReg,8.0,12,0.06550878068466663,8.0,12.0,21.532264135123853,
+chrono-fr,siso,C2b best of nine S-val > S-train,8.0,12,0.10725920654952198,8.0,12.0,34.09581001111249,
+chrono-fr,siso,"C2 increase, test-block choice over validation choice",,12,0.29044316257497926,,,35.039687160071985,15.377391648925352
+chrono-fr,siso_uk,C1 best of nine > LinReg,6.0,12,0.008152431210671107,6.0,12.0,6.534755877127168,
+chrono-fr,siso_uk,C1n best nonlinear > LinReg,7.0,12,0.01701513062698523,7.0,12.0,13.430597407692218,
+chrono-fr,siso_uk,C2b best of nine S-val > S-train,11.0,12,0.13301042386466413,11.0,12.0,25.803209050148112,
+chrono-fr,siso_uk,"C2 increase, test-block choice over validation choice",,12,0.2659958785400937,,,52.21334504451386,24.11009892148347
+chrono-fr,miso,C1 best of nine > LinReg,8.0,12,0.025013101742978883,8.0,12.0,15.364302022271772,
+chrono-fr,miso,C1n best nonlinear > LinReg,9.0,12,0.10750276177573292,9.0,12.0,54.89086194849966,
+chrono-fr,miso,C2b best of nine S-val > S-train,8.0,12,0.11652124832955327,8.0,12.0,32.16666310112656,
+chrono-fr,miso,"C2 increase, test-block choice over validation choice",,12,0.3225417272450042,,,46.318506808333005,13.759723582169789
+chrono-fr,miso_uk,C1 best of nine > LinReg,7.0,12,0.029139060542577033,7.0,12.0,34.0661767351679,
+chrono-fr,miso_uk,C1n best nonlinear > LinReg,8.0,12,0.0840642462648708,8.0,12.0,58.5469116968253,
+chrono-fr,miso_uk,C2b best of nine S-val > S-train,8.0,12,0.15586235897847078,8.0,12.0,44.04623256507053,
+chrono-fr,miso_uk,"C2 increase, test-block choice over validation choice",,12,0.4576369103188579,,,47.38785116305306,41.00296935475042
+chrono-fr,all,C1 best of nine > LinReg,29.0,48,0.023009736994869405,29.0,48.0,15.115593487033976,
+chrono-fr,all,C1n best nonlinear > LinReg,32.0,48,0.03701599843997827,32.0,48.0,22.900305589247992,
+chrono-fr,all,C2b best of nine S-val > S-train,35.0,48,0.11870199889247388,35.0,48.0,32.90443060504515,
+chrono-fr,all,"C2 increase, test-block choice over validation choice",,48,0.3225417272450042,,,48.059436986047835,41.00296935475042
+chrono-osa/inner-lag,siso,C1 best of nine > LinReg,7.0,12,0.11557469469838189,7.0,12.0,26.412062405369113,
+chrono-osa/inner-lag,siso,C1n best nonlinear > LinReg,7.0,12,0.11557469469838189,7.0,12.0,26.412062405369113,
+chrono-osa/inner-lag,siso,C2b best of nine S-val > S-train,5.0,12,-0.021387561837829416,5.0,12.0,-3.1338721265057643,
+chrono-osa/inner-lag,siso,"C2 increase, test-block choice over validation choice",,12,0.41961073375402047,,,67.32005600757803,5.9663446900215655
+chrono-osa/inner-lag,siso_uk,C1 best of nine > LinReg,7.0,12,0.016996550460300963,8.0,12.0,15.357243795069309,
+chrono-osa/inner-lag,siso_uk,C1n best nonlinear > LinReg,7.0,12,0.02179279494020614,8.0,12.0,21.00410620073606,
+chrono-osa/inner-lag,siso_uk,C2b best of nine S-val > S-train,9.0,12,0.26670376998931045,9.0,12.0,54.392749218940914,
+chrono-osa/inner-lag,siso_uk,"C2 increase, test-block choice over validation choice",,12,0.3087603770159098,,,46.76737351776323,17.688112305231133
+chrono-osa/inner-lag,miso,C1 best of nine > LinReg,8.0,12,0.15009363522200586,8.0,12.0,28.417948390011603,
+chrono-osa/inner-lag,miso,C1n best nonlinear > LinReg,8.0,12,0.15009363522200586,8.0,12.0,28.417948390011603,
+chrono-osa/inner-lag,miso,C2b best of nine S-val > S-train,8.0,12,0.07119899232198684,8.0,12.0,28.29658086531856,
+chrono-osa/inner-lag,miso,"C2 increase, test-block choice over validation choice",,12,0.2664819460909278,,,37.316073708999355,0.6736531888761641
+chrono-osa/inner-lag,miso_uk,C1 best of nine > LinReg,8.0,12,0.059513566754967995,8.0,12.0,48.16018769019972,
+chrono-osa/inner-lag,miso_uk,C1n best nonlinear > LinReg,9.0,12,0.33672666839486687,9.0,12.0,66.40553446590029,
+chrono-osa/inner-lag,miso_uk,C2b best of nine S-val > S-train,8.0,11,0.01852986333015122,8.0,11.0,13.229289172829226,
+chrono-osa/inner-lag,miso_uk,"C2 increase, test-block choice over validation choice",,12,0.25838458819013216,,,46.005790593819974,13.537837842037732
+chrono-osa/inner-lag,all,C1 best of nine > LinReg,30.0,48,0.03334081739942513,31.0,48.0,24.559590963005547,
+chrono-osa/inner-lag,all,C1n best nonlinear > LinReg,31.0,48,0.09202377863590061,32.0,48.0,26.887737516549024,
+chrono-osa/inner-lag,all,C2b best of nine S-val > S-train,30.0,47,0.07603668449723354,30.0,47.0,24.85263904479268,
+chrono-osa/inner-lag,all,"C2 increase, test-block choice over validation choice",,48,0.33661768883280807,,,51.387518201843974,17.688112305231133
+chrono-fr/inner-lag,siso,C1 best of nine > LinReg,9.0,12,0.09989042050912622,9.0,12.0,26.912173870137394,
+chrono-fr/inner-lag,siso,C1n best nonlinear > LinReg,9.0,12,0.13053099239361943,9.0,12.0,42.48527067119559,
+chrono-fr/inner-lag,siso,C2b best of nine S-val > S-train,7.0,12,0.08270188958523643,7.0,12.0,22.236786673683312,
+chrono-fr/inner-lag,siso,"C2 increase, test-block choice over validation choice",,12,0.44282313779128335,,,50.126561138237136,8.489928514585191
+chrono-fr/inner-lag,siso_uk,C1 best of nine > LinReg,7.0,12,0.027714821253566946,7.0,12.0,18.328205312024693,
+chrono-fr/inner-lag,siso_uk,C1n best nonlinear > LinReg,8.0,12,0.041436085077572404,8.0,12.0,30.218310246590704,
+chrono-fr/inner-lag,siso_uk,C2b best of nine S-val > S-train,10.0,12,0.14817242929624042,10.0,12.0,40.98932495530825,
+chrono-fr/inner-lag,siso_uk,"C2 increase, test-block choice over validation choice",,12,0.2533576085760624,,,54.51938981003972,6514907.359388627
+chrono-fr/inner-lag,miso,C1 best of nine > LinReg,8.0,12,0.09381653786050304,8.0,12.0,26.31507758906986,
+chrono-fr/inner-lag,miso,C1n best nonlinear > LinReg,9.0,12,0.2718115298651195,9.0,12.0,51.18334170180492,
+chrono-fr/inner-lag,miso,C2b best of nine S-val > S-train,8.0,12,0.1418105524838215,8.0,12.0,24.20138233467695,
+chrono-fr/inner-lag,miso,"C2 increase, test-block choice over validation choice",,12,0.25483490973456824,,,36.45596981187957,3.438772834377388
+chrono-fr/inner-lag,miso_uk,C1 best of nine > LinReg,11.0,12,0.4410197039817335,11.0,12.0,90.32502978746815,
+chrono-fr/inner-lag,miso_uk,C1n best nonlinear > LinReg,12.0,12,0.49751586185924496,12.0,12.0,110.56265059183984,
+chrono-fr/inner-lag,miso_uk,C2b best of nine S-val > S-train,10.0,12,0.1971681280227902,10.0,12.0,28.123386782894855,
+chrono-fr/inner-lag,miso_uk,"C2 increase, test-block choice over validation choice",,12,0.22772945411434364,,,44.041861037883265,41.00296935475042
+chrono-fr/inner-lag,all,C1 best of nine > LinReg,35.0,48,0.08176286751494172,35.0,48.0,31.436418192947976,
+chrono-fr/inner-lag,all,C1n best nonlinear > LinReg,38.0,48,0.13419066812322494,38.0,48.0,41.14410065115294,
+chrono-fr/inner-lag,all,C2b best of nine S-val > S-train,35.0,48,0.13583788951496062,35.0,48.0,28.25003423982561,
+chrono-fr/inner-lag,all,"C2 increase, test-block choice over validation choice",,48,0.28309115352980907,,,48.11348245121172,6514907.359388627

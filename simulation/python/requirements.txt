@@ -1,0 +1,8 @@
+# Direct dependencies of the phase 3 reproduction code, exact pins (approved 2026-10-22).
+# Interpreter: CPython 3.14.7. Install into simulation/python/.venv only.
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5

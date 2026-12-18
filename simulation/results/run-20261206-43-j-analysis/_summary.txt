@@ -1,0 +1,210 @@
+section                                                      quantity  config    value
+     J1                                        n split-configurations    siso   12.000
+     J1                                       median best_val_r2_test    siso   -0.168
+     J1                                     median best_train_r2_test    siso   -0.215
+     J1                                      median best_test_r2_test    siso    0.202
+     J1                                            median arx_r2_test    siso   -0.087
+     J1                                               median optimism    siso    0.262
+     J1                              splits with best_val_r2_test < 0    siso    7.000
+     J1                                   splits with arx_r2_test < 0    siso    8.000
+     J1                              median (S-train - S-val) test R2    siso   -0.139
+     J1                                        n split-configurations siso_uk   12.000
+     J1                                       median best_val_r2_test siso_uk    0.368
+     J1                                     median best_train_r2_test siso_uk    0.001
+     J1                                      median best_test_r2_test siso_uk    0.609
+     J1                                            median arx_r2_test siso_uk    0.425
+     J1                                               median optimism siso_uk    0.254
+     J1                              splits with best_val_r2_test < 0 siso_uk    3.000
+     J1                                   splits with arx_r2_test < 0 siso_uk    3.000
+     J1                              median (S-train - S-val) test R2 siso_uk   -0.199
+     J1                                        n split-configurations    miso   12.000
+     J1                                       median best_val_r2_test    miso   -0.086
+     J1                                     median best_train_r2_test    miso   -0.065
+     J1                                      median best_test_r2_test    miso    0.269
+     J1                                            median arx_r2_test    miso   -0.089
+     J1                                               median optimism    miso    0.256
+     J1                              splits with best_val_r2_test < 0    miso    6.000
+     J1                                   splits with arx_r2_test < 0    miso    6.000
+     J1                              median (S-train - S-val) test R2    miso   -0.082
+     J1                                        n split-configurations miso_uk   12.000
+     J1                                       median best_val_r2_test miso_uk    0.483
+     J1                                     median best_train_r2_test miso_uk    0.197
+     J1                                      median best_test_r2_test miso_uk    0.574
+     J1                                            median arx_r2_test miso_uk    0.418
+     J1                                               median optimism miso_uk    0.139
+     J1                              splits with best_val_r2_test < 0 miso_uk    4.000
+     J1                                   splits with arx_r2_test < 0 miso_uk    5.000
+     J1                              median (S-train - S-val) test R2 miso_uk   -0.142
+     J1                                        n split-configurations     all   48.000
+     J1                                       median best_val_r2_test     all    0.144
+     J1                                     median best_train_r2_test     all   -0.101
+     J1                                      median best_test_r2_test     all    0.482
+     J1                                            median arx_r2_test     all    0.063
+     J1                                               median optimism     all    0.226
+     J1                              splits with best_val_r2_test < 0     all   20.000
+     J1                                   splits with arx_r2_test < 0     all   22.000
+     J1                              median (S-train - S-val) test R2     all   -0.128
+     J1                             median best_val_r2_test, well F11     all   -0.399
+     J1                                  median arx_r2_test, well F11     all  -15.574
+     J1                             median best_val_r2_test, well F14     all   -0.148
+     J1                                  median arx_r2_test, well F14     all   -0.015
+     J1                            median best_val_r2_test, well F15D     all    0.165
+     J1                                 median arx_r2_test, well F15D     all    0.214
+     J1                             median best_val_r2_test, well F1C     all    0.812
+     J1                                  median arx_r2_test, well F1C     all    0.782
+     J1                                     per-seed optimism: median     all    0.153
+     J1                                per-seed optimism > 0.1: share     all    0.569
+     J1                               S-val winner count MLP (of 480)     all  119.000
+     J1                      S-val winner count DecisionTree (of 480)     all   79.000
+     J1                            S-val winner count LinReg (of 480)     all   58.000
+     J1                      S-val winner count RandomForest (of 480)     all   54.000
+     J1                               S-val winner count SVM (of 480)     all   38.000
+     J1                  S-val winner count GradientBoosting (of 480)     all   35.000
+     J1                               S-val winner count KNN (of 480)     all   35.000
+     J1                           S-val winner count PolyReg (of 480)     all   34.000
+     J1                        S-val winner count ExtraTrees (of 480)     all   28.000
+     C6                       median seed sd of test R2, DecisionTree     all    0.304
+     C6                    median seed range of test R2, DecisionTree     all    0.824
+     C6                    splits with seed range > 0.1, DecisionTree     all   46.000
+     C6                         median seed sd of test R2, ExtraTrees     all    0.109
+     C6                      median seed range of test R2, ExtraTrees     all    0.359
+     C6                      splits with seed range > 0.1, ExtraTrees     all   42.000
+     C6                   median seed sd of test R2, GradientBoosting     all    0.320
+     C6                median seed range of test R2, GradientBoosting     all    0.941
+     C6                splits with seed range > 0.1, GradientBoosting     all   48.000
+     C6                                median seed sd of test R2, KNN     all    0.071
+     C6                             median seed range of test R2, KNN     all    0.224
+     C6                             splits with seed range > 0.1, KNN     all   39.000
+     C6                             median seed sd of test R2, LinReg     all    0.000
+     C6                          median seed range of test R2, LinReg     all    0.000
+     C6                          splits with seed range > 0.1, LinReg     all    5.000
+     C6                                median seed sd of test R2, MLP     all    0.268
+     C6                             median seed range of test R2, MLP     all    0.852
+     C6                             splits with seed range > 0.1, MLP     all   44.000
+     C6                            median seed sd of test R2, PolyReg     all    0.000
+     C6                         median seed range of test R2, PolyReg     all    0.000
+     C6                         splits with seed range > 0.1, PolyReg     all    1.000
+     C6                       median seed sd of test R2, RandomForest     all    0.110
+     C6                    median seed range of test R2, RandomForest     all    0.352
+     C6                    splits with seed range > 0.1, RandomForest     all   41.000
+     C6                                median seed sd of test R2, SVM     all    0.411
+     C6                             median seed range of test R2, SVM     all    1.203
+     C6                             splits with seed range > 0.1, SVM     all   42.000
+     C6             median seed range of best-of-nine (S-val) test R2     all    0.599
+     C6                     splits with best-of-nine seed range > 0.1     all   43.000
+     J2                                            median test R2 ARX    siso   -0.706
+     J2                                                         n ARX    siso   12.000
+     J2                                           median test R2 OE-r    siso   -0.058
+     J2                                                        n OE-r    siso   12.000
+     J2                                       median test R2 OE-s-rej    siso    0.080
+     J2                                                    n OE-s-rej    siso   12.000
+     J2                                            median test R2 ARX siso_uk    0.425
+     J2                                                         n ARX siso_uk   12.000
+     J2                                           median test R2 OE-r siso_uk    0.544
+     J2                                                        n OE-r siso_uk   12.000
+     J2                                       median test R2 OE-s-rej siso_uk    0.091
+     J2                                                    n OE-s-rej siso_uk   12.000
+     J2                                            median test R2 ARX    miso   -1.062
+     J2                                                         n ARX    miso   12.000
+     J2                                           median test R2 OE-r    miso   -0.360
+     J2                                                        n OE-r    miso   12.000
+     J2                                       median test R2 OE-s-rej    miso   -0.423
+     J2                                                    n OE-s-rej    miso   12.000
+     J2                                            median test R2 ARX miso_uk    0.310
+     J2                                                         n ARX miso_uk   12.000
+     J2                                           median test R2 OE-r miso_uk    0.221
+     J2                                                        n OE-r miso_uk   12.000
+     J2                                       median test R2 OE-s-rej miso_uk    0.089
+     J2                                                    n OE-s-rej miso_uk   12.000
+     J2                                            median test R2 ARX     all   -0.027
+     J2                                                         n ARX     all   48.000
+     J2                                           median test R2 OE-r     all    0.153
+     J2                                                        n OE-r     all   48.000
+     J2                                       median test R2 OE-s-rej     all   -0.008
+     J2                                                    n OE-s-rej     all   48.000
+     J2                                     selected OE-r: rho > 0.99     all   17.000
+     J2                                              selected OE-r: n     all   48.000
+     J2       selected OE-r: median restarts within 1e-6 of best cost     all   20.000
+     J2                          selected OE-r: restarts at best = 20     all   26.000
+     J2                           selected OE-r: restarts at best = 1     all    8.000
+     J2               selected OE-r: median restart spread of test R2     all    0.000
+     J2                           selected OE-r: restart spread > 0.1     all   17.000
+     J2                                                 all OE-r fits     all 5760.000
+     J2             all OE-r fits: max|kappa| = KAPPA_MAX (saturated)     all 3358.000
+     J2                                     all OE-r fits: rho > 0.99     all 3753.000
+     J2                     all OE-r fits: rho > 0.995 (root-finding)     all  746.000
+     J2                     all OE-r fits: status 0 (iteration limit)     all 2116.000
+     J2                                        selected ARX: rho >= 1     all    1.000
+     J2                                               selected ARX: n     all   48.000
+     J3                               median test R2 MLP-OSA (finite)    siso   -1.802
+     J3                              splits with MLP-OSA test R2 < -1    siso   10.000
+     J3      splits with MLP-OSA missing (all selected fits diverged)    siso    0.000
+     J3                               median test R2 MLP-SIM (finite)    siso   -0.992
+     J3                              splits with MLP-SIM test R2 < -1    siso    6.000
+     J3      splits with MLP-SIM missing (all selected fits diverged)    siso    0.000
+     J3                              median test R2 POLY-OSA (finite)    siso   -0.551
+     J3                             splits with POLY-OSA test R2 < -1    siso    3.000
+     J3     splits with POLY-OSA missing (all selected fits diverged)    siso    4.000
+     J3                              median test R2 POLY-SIM (finite)    siso    0.353
+     J3                             splits with POLY-SIM test R2 < -1    siso    2.000
+     J3     splits with POLY-SIM missing (all selected fits diverged)    siso    4.000
+     J3                               median test R2 MLP-OSA (finite) siso_uk    0.258
+     J3                              splits with MLP-OSA test R2 < -1 siso_uk    3.000
+     J3      splits with MLP-OSA missing (all selected fits diverged) siso_uk    0.000
+     J3                               median test R2 MLP-SIM (finite) siso_uk    0.103
+     J3                              splits with MLP-SIM test R2 < -1 siso_uk    3.000
+     J3      splits with MLP-SIM missing (all selected fits diverged) siso_uk    0.000
+     J3                              median test R2 POLY-OSA (finite) siso_uk    0.274
+     J3                             splits with POLY-OSA test R2 < -1 siso_uk    2.000
+     J3     splits with POLY-OSA missing (all selected fits diverged) siso_uk    3.000
+     J3                              median test R2 POLY-SIM (finite) siso_uk    0.384
+     J3                             splits with POLY-SIM test R2 < -1 siso_uk    2.000
+     J3     splits with POLY-SIM missing (all selected fits diverged) siso_uk    3.000
+     J3                               median test R2 MLP-OSA (finite)    miso   -2.798
+     J3                              splits with MLP-OSA test R2 < -1    miso    8.000
+     J3      splits with MLP-OSA missing (all selected fits diverged)    miso    0.000
+     J3                               median test R2 MLP-SIM (finite)    miso   -0.774
+     J3                              splits with MLP-SIM test R2 < -1    miso    5.000
+     J3      splits with MLP-SIM missing (all selected fits diverged)    miso    0.000
+     J3                              median test R2 POLY-OSA (finite)    miso   -1.776
+     J3                             splits with POLY-OSA test R2 < -1    miso    6.000
+     J3     splits with POLY-OSA missing (all selected fits diverged)    miso    2.000
+     J3                              median test R2 POLY-SIM (finite)    miso   -1.657
+     J3                             splits with POLY-SIM test R2 < -1    miso    5.000
+     J3     splits with POLY-SIM missing (all selected fits diverged)    miso    4.000
+     J3                               median test R2 MLP-OSA (finite) miso_uk    0.215
+     J3                              splits with MLP-OSA test R2 < -1 miso_uk    2.000
+     J3      splits with MLP-OSA missing (all selected fits diverged) miso_uk    0.000
+     J3                               median test R2 MLP-SIM (finite) miso_uk   -0.684
+     J3                              splits with MLP-SIM test R2 < -1 miso_uk    5.000
+     J3      splits with MLP-SIM missing (all selected fits diverged) miso_uk    0.000
+     J3                              median test R2 POLY-OSA (finite) miso_uk    0.163
+     J3                             splits with POLY-OSA test R2 < -1 miso_uk    3.000
+     J3     splits with POLY-OSA missing (all selected fits diverged) miso_uk    2.000
+     J3                              median test R2 POLY-SIM (finite) miso_uk   -0.144
+     J3                             splits with POLY-SIM test R2 < -1 miso_uk    3.000
+     J3     splits with POLY-SIM missing (all selected fits diverged) miso_uk    2.000
+     J3                               median test R2 MLP-OSA (finite)     all   -0.896
+     J3                              splits with MLP-OSA test R2 < -1     all   23.000
+     J3      splits with MLP-OSA missing (all selected fits diverged)     all    0.000
+     J3                               median test R2 MLP-SIM (finite)     all   -0.621
+     J3                              splits with MLP-SIM test R2 < -1     all   19.000
+     J3      splits with MLP-SIM missing (all selected fits diverged)     all    0.000
+     J3                              median test R2 POLY-OSA (finite)     all   -0.296
+     J3                             splits with POLY-OSA test R2 < -1     all   14.000
+     J3     splits with POLY-OSA missing (all selected fits diverged)     all   11.000
+     J3                              median test R2 POLY-SIM (finite)     all    0.284
+     J3                             splits with POLY-SIM test R2 < -1     all   12.000
+     J3     splits with POLY-SIM missing (all selected fits diverged)     all   13.000
+     J3                   selected MLP-OSA fits at maxiter (status 1)     all  370.000
+     J3                                         selected MLP-OSA fits     all  480.000
+     J3                   selected MLP-SIM fits at maxiter (status 1)     all  469.000
+     J3                                         selected MLP-SIM fits     all  480.000
+     C8         LinReg: correct free run missing (all seeds diverged)     all    0.000
+     C8                       LinReg: D2 missing (all seeds diverged)     all    0.000
+     C8        PolyReg: correct free run missing (all seeds diverged)     all   13.000
+     C8                      PolyReg: D2 missing (all seeds diverged)     all   12.000
+     C5     validation-chosen sim-error model OE-r (per seed, of 480)     all  210.000
+     C5  validation-chosen sim-error model MLP-SIM (per seed, of 480)     all  157.000
+     C5 validation-chosen sim-error model POLY-SIM (per seed, of 480)     all  113.000
+     C5            chosen sim-error model diverged on test (per seed)     all   30.000

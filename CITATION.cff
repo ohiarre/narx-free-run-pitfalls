@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite them as below."
+title: "Code and records for: A one-step-late simulation loop and other free-run evaluation pitfalls in NARX soft sensors"
+authors:
+  - family-names: Abdulmalik
+    given-names: Abdulmuizz
+    affiliation: "King Fahd University of Petroleum & Minerals"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/ohiarre/narx-free-run-pitfalls"

@@ -1,0 +1,8 @@
+.venv/
+.venv-authors/
+.py311/
+__pycache__/
+*.pyc
+simulation/data/*.xlsx
+simulation/data/*.csv
+simulation/figures/

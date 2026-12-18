@@ -1,0 +1,11 @@
+first,second,model,r2_wins,r2_median_diff,rmse_wins,rmse_median_diff_sm3d
+chrono-fr,chrono-osa,b9,17/48,-0.011010605013528123,16/48,-5.172849362229542
+chrono-fr,chrono-osa,b8,22/48,-0.00042033245339495595,21/48,-0.4967064442895719
+chrono-fr,chrono-osa,lin,3/48,0.0,3/48,0.0
+chrono-osa,shuffled-osa,b9,29/48,0.004257679981434961,28/48,1.2474087567778582
+chrono-osa,shuffled-osa,b8,30/48,0.0060698313980172836,28/48,2.6783442467845475
+chrono-osa,shuffled-osa,lin,13/48,0.0,13/48,0.0
+chrono-fr,shuffled-osa,b9,20/48,-0.00392778257078652,21/48,-1.1968370883060118
+chrono-fr,shuffled-osa,b8,27/48,0.010603951535422873,27/48,1.4364766132747917
+chrono-fr,shuffled-osa,lin,12/48,0.0,12/48,0.0
+chrono-osa and chrono-fr choose the same candidate (share of lag cells),,all,15871/25920,,,
