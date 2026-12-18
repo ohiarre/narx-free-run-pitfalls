@@ -3,6 +3,5 @@
   "upload_type": "software",
   "description": "Code, dated analysis plans, run records and verification scripts behind the manuscript 'A one-step-late simulation loop and other free-run evaluation pitfalls in NARX soft sensors'. Includes a free-run loop test against an analytical reference, the 2x2 reproduction of a published Volve soft sensor (correct, parsing issue only, delayed loop only, both), and the multi-well and synthetic selection studies. The Volve data are not redistributed.",
   "creators": [{"name": "Abdulmalik, Abdulmuizz", "affiliation": "King Fahd University of Petroleum & Minerals"}],
-  "license": "MIT",
   "keywords": ["system identification", "NARX", "free-run simulation", "soft sensors", "model validation", "reproducibility", "Volve"]
 }

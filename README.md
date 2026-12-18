@@ -42,4 +42,4 @@ repository is a snapshot of that repository's code, plans and records; the snaps
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Documents (plans, records, derivations): CC BY 4.0.
+Code: no licence is granted for now (all rights reserved). Documents (plans, records, derivations): CC BY 4.0.
