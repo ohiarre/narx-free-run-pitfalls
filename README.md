@@ -2,7 +2,7 @@
 
 Code, dated analysis plans, run records and checks behind the manuscript
 "A one-step-late simulation loop and other free-run evaluation pitfalls in NARX soft sensors"
-(A. Abdulmalik and M. M. Al-Dhaifallah, King Fahd University of Petroleum & Minerals).
+(A. Abdulmalik, King Fahd University of Petroleum & Minerals).
 The manuscript itself is not part of this repository.
 
 ## What is where
